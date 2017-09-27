@@ -2,7 +2,7 @@ With ARKit, Apple has taken no steps to provide a feed to the camera image that'
 
 Not that it's bad or anything, part of me understands why, part of me also wondering why not, since, how much camera image manipulation does one expect to do in an augmented reality application anyways. 
 
-ofxARKit provides a way to render that camera image, through a little bit of tricker, albeit with a few minor hitches if you're not on an iPhone. 
+ofxARKit provides a way to render that camera image, albeit with a few minor hitches if you're not on an iPhone. 
 
 __General Notes__
 * It would appear that ARKit will always be capturing new information at 1280x720. This appears to be the case regardless of device and orientation of the device.
