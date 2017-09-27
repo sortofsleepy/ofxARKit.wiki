@@ -1,3 +1,6 @@
+__537c3a81b8dbec92fafffb5e90a7e83ecb9e245f__
+* Remove perspective correction flag that was used for testing
+
 __bb48aef96d812e6f69053719b1055aef199dc1ce__
 * Merge branch 'develop'
 
