@@ -1,3 +1,5 @@
+(11/3/2017 - There may be a cross device solution now, not sure when [this](https://developer.apple.com/documentation/arkit/arframe/2923543-displaytransform) was added but will be looking to add this in the not too distant future.)
+
 With ARKit, Apple has taken no steps to provide a feed to the camera image that's getting processed and giving users an easy API to use to render that image. Sadly all of that work needs to be done by hand. (╯°□°）╯︵ ┻━┻
 
 Not that it's bad or anything, part of me understands why, part of me also wondering why not, since, how much camera image manipulation does one expect to do in an augmented reality application anyways. 
