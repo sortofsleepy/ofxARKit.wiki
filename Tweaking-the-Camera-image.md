@@ -4,8 +4,6 @@
 
 With ARKit, Apple has taken no steps to provide a feed to the camera image that's getting processed and giving users an easy API to use to render that image. Sadly all of that work needs to be done by hand. (╯°□°）╯︵ ┻━┻
 
-Not that it's bad or anything, part of me understands why, part of me also wondering why not, since, how much camera image manipulation does one expect to do in an augmented reality application anyways. 
-
 ofxARKit provides a way to render that camera image, albeit with a few minor hitches if you're not on an iPhone. 
 
 __General Notes__
