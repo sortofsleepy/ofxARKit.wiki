@@ -10,4 +10,5 @@ There are the following classes/files that are part of the addon
 * `ARShaders` : this stores the core shaders needed by the addon.
 * `ARSessionSetup` : provides a helper function for quickly generating a new session. 
 * `ARUtils.h` : this stores various utility functions
+* `ARProcessor.h`: this provides a wrapper around all of the other classes in the addon, combining common functionality that someone might typically need. 
 
