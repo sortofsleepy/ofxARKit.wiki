@@ -1,7 +1,3 @@
-~~(11/3/2017 - There may be a cross device solution now, not sure when [this](https://developer.apple.com/documentation/arkit/arframe/2923543-displaytransform) was added but will be looking to add this in the not too distant future.)~~
-
-(11/9/2017 - I was dumb and forgot I already started to work that function in! 😝  - currently working towards matching the functionality in the Metal examples) 
-
 With ARKit, Apple has taken no steps to provide a feed to the camera image that's getting processed and giving users an easy API to use to render that image. Sadly all of that work needs to be done by hand. (╯°□°）╯︵ ┻━┻
 
 ofxARKit provides a way to render that camera image, albeit with a few minor hitches if you're not on an iPhone. 
@@ -25,6 +21,8 @@ Given that it's unlikely I'll be able to fully test on an iPad anytime soon, the
 
 * `setCameraImageDimensions(float x, float y)`
   * If need be, this function will let you set custom dimensions for drawing the camera image. Note that things are set up currently to flip width/height values when in portrait. You can use `getImageCameraBounds` here as well to help figure out the correct dimensions to draw the camera image in. Also keep in mind `ofGetWindowWidth/ofGetWindowHeight` will return the current dimensions of the screen in points which may be helpful as well. 
+
+* `drawScaled(int x, int y, float w, float h)` A new function for rendering. By default, the camera image will render just using a VBO mesh, this will allow you to alter the default drawing position as well as width and height using an FBO. If no parameters are passed in, the values used will be the values that were set using the above functions. 
 
 
 __If I've solved this issue, will you accept my PR?__ 
