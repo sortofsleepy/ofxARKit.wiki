@@ -22,7 +22,8 @@ Given that it's unlikely I'll be able to fully test on an iPad anytime soon, the
 * `setCameraImageDimensions(float x, float y)`
   * If need be, this function will let you set custom dimensions for drawing the camera image. Note that things are set up currently to flip width/height values when in portrait. You can use `getImageCameraBounds` here as well to help figure out the correct dimensions to draw the camera image in. Also keep in mind `ofGetWindowWidth/ofGetWindowHeight` will return the current dimensions of the screen in points which may be helpful as well. 
 
-* `drawScaled(int x, int y, float w, float h)` A new function for rendering. By default, the camera image will render just using a VBO mesh, this will allow you to alter the default drawing position as well as width and height using an FBO. If no parameters are passed in, the values used will be the values that were set using the above functions. 
+* `drawScaled(int x, int y, float w, float h)` 
+  * A new function for rendering. By default, the camera image will render just using a VBO mesh, this will allow you to alter the default drawing position as well as width and height using an FBO. If no parameters are passed in, the values used will be the values that were set using the above functions. 
 
 
 __If I've solved this issue, will you accept my PR?__ 
