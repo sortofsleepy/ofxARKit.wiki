@@ -1,9 +1,15 @@
-In the event you ever need to go back a version after an update, `master` is always tagged prior to merging from develop. Each tag is named for the date on which a merge from `develop` to `master` occurs. 
+Just some general guidelines of how the workflow for the addon has been up to now. 
 
-A changelog will always be written as well with the date of the merge. It will contain notes of everything that was merged into `master` from `develop` on that day. 
+All work ought to be done in the `develop` branch. If you're working on something substantial - it's recommended to work off of your own separate branch, but it's not a hard or fast rule. 
+
+When you're ready to merge into master; make a new tag for the current state of master. Put the date (or something very descriptive) as the tag name. This way if things go wrong - we still have access to the last known working state of the addon.
+
+A changelog ought to be written as well with the date of the merge. It ought to contain notes of everything that was merged into `master` from `develop` on that day. 
 
 To get a nice detailed log output, run 
 
 `git log <tag or sha>..HEAD`
 
 This will return all the commits from the specified tag or sha to the current state of `master` which should at this point contain changed merged in from `develop`
+
+Add a new wiki page for the new changelog. 
