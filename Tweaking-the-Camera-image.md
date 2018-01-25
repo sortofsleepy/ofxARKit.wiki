@@ -11,7 +11,7 @@ __General Notes__
 
 __What do I do if I need to re-orient my camera image?__
 
-Given that it's unlikely I'll be able to fully test on an iPad anytime soon, the ARCam class provides some helper methods to allow users to custom adjust the rendered camera image as necessary. 
+Given that I don't have easy access to an iPad, the ARCam class provides some helper methods to allow users to custom adjust the rendered camera image as necessary. 
 
 * ` setCameraImagePosition(float xShift,float yShift);`
   * This allows you to set the x and y position of where the image gets rendered on screen. 
@@ -23,7 +23,7 @@ Given that it's unlikely I'll be able to fully test on an iPad anytime soon, the
   * If need be, this function will let you set custom dimensions for drawing the camera image. Note that things are set up currently to flip width/height values when in portrait. You can use `getImageCameraBounds` here as well to help figure out the correct dimensions to draw the camera image in. Also keep in mind `ofGetWindowWidth/ofGetWindowHeight` will return the current dimensions of the screen in points which may be helpful as well. 
 
 * `drawScaled(int x, int y, float w, float h)` 
-  * A new function for rendering. By default, the camera image will render just using a VBO mesh, this will allow you to alter the default drawing position as well as width and height using an FBO. If no parameters are passed in, the values used will be the values that were set using the above functions. 
+  * A new function for rendering. By default, the camera image will render just using a VBO mesh, this will allow you to alter the default drawing position as well as width and height using an FBO. The parameters are optional; if no parameters are passed in, the values used will be the values that were set using the above functions. 
 
 
 __If I've solved this issue, will you accept my PR?__ 
