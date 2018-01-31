@@ -3,7 +3,7 @@ With ARKit, Apple has taken no steps to provide a feed to the camera image that'
 ofxARKit provides a way to render that camera image, albeit with a few minor hitches if you're not on an iPhone. 
 
 __General Notes__
-* It would appear that ARKit will always be capturing new information at 1280x720. This appears to be the case regardless of device and orientation of the device.
+* It would appear that ARKit will always be capturing new information at 1280x720 **(note that 11.3 will bring more resolutions depending on your device)**. This appears to be the case regardless of device and orientation of the device.
 * iPhone 6S and 7 are the only fully tested devices. They've been shown to re-render the image correctly without any need to make adjustments. It's assumed that other A9 equipped iPhones should perform the same.
 * iPads have been partially tested, but not to the same extent due to lack of a device on hand. 
 * given that, on iPads, there may be an odd offset of the camera image due to trying maintain the proper aspect ratio
@@ -11,7 +11,7 @@ __General Notes__
 
 __What do I do if I need to re-orient my camera image?__
 
-Given that I don't have easy access to an iPad, the ARCam class provides some helper methods to allow users to custom adjust the rendered camera image as necessary. 
+By default - ARCam will render things using a VBO mesh while applying changes from ARFrame's `displayTransformForOrientation` function. If you need to make adjustments, ARCam class provides some helper methods to allow users to custom adjust the rendered camera image as necessary. 
 
 * ` setCameraImagePosition(float xShift,float yShift);`
   * This allows you to set the x and y position of where the image gets rendered on screen. 
