@@ -1,3 +1,5 @@
+(Note - these changes are reflected on `develop`)
+
 With ARKit, Apple has taken no steps to provide a feed to the camera image that's getting processed and giving users an easy API to use to render that image. Sadly all of that work needs to be done by hand. (╯°□°）╯︵ ┻━┻
 
 ofxARKit provides a way to render that camera image, albeit with a few minor hitches if you're not on an iPhone. 
