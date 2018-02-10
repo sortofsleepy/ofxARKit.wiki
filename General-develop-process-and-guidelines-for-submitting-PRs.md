@@ -1,5 +1,11 @@
-Just some general guidelines of how the workflow for the addon has been up to now. 
+Just some general guidelines of how the workflow for the addon has been up to now as well as how you should submit PRs. 
 
+PRs
+=====
+If you'd like to submit a PR - please make sure to make it against the `develop` branch.
+
+Contributors
+======
 All work ought to be done in the `develop` branch. If you're working on something substantial - it's recommended to work off of your own separate branch, but it's not a hard or fast rule. 
 
 When you're ready to merge into master; make a new tag for the current state of master. Put the date (or something very descriptive) as the tag name. This way if things go wrong - we still have access to the last known working state of the addon.
