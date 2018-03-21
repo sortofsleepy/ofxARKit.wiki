@@ -15,7 +15,7 @@ There are the following classes/files that are part of the addon
 ***Notes***
 
 * For whatever reason, it seems that if your code contains any face tracking related features, even features that you aren't actively using, Apple will require you to come up with a privacy statement. 
-There is a `#define` statement in `ofxARKit.h` that defines `AR_FACE_TRACKING` which should be set to true or false depending on whether or not your app includes face tracking. If you're using the classes individually, you may have to add the define statement yourself or remove the surrounding `ifdefs` from the related functions. 
-* note that this is only in `develop` at the moment.  
-* this is all according to a [Unity related thread](https://forum.unity.com/threads/submitting-arkit-apps-to-appstore-without-face-tracking.504572/
-)
+There is a `#define` statement in `ARFaceTrackingBool.h` that defines a variable called `AR_FACE_TRACKING`. This should be set to `true` or `false` depending on whether or not your app includes face tracking. If you're using the classes individually, you may have to add the define statement yourself or remove the surrounding `ifdefs` from the related functions.
+* this was prompted by a [Unity related thread](https://forum.unity.com/threads/submitting-arkit-apps-to-appstore-without-face-tracking.504572/), but is also noted in this quote from [the Apple Developer `ARFaceTrackingConfiguration` docs](https://developer.apple.com/documentation/arkit/arfacetrackingconfiguration):
+
+> "If you use ARKit face tracking features your app must include a privacy policy describing to users how you intend to use face tracking and face data."
