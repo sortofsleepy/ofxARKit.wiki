@@ -1,21 +1,27 @@
 Just some general guidelines of how the workflow for the addon has been up to now as well as how you should submit PRs. 
 
-PRs
-=====
-If you'd like to submit a PR - please make sure to make it against the `develop` branch.
+(rough draft - will remove this message when considered complete)
 
-Contributors
-======
-All work ought to be done in the `develop` branch. If you're working on something substantial - it's recommended to work off of your own separate branch, but it's not a hard or fast rule. Please try to be as detailed as possible with your commits. 
+Pull Requests
+===
+If you'd like to submit a Pull Request - please make sure to make it against the `develop` branch. Also please include in your PR title depending on what your Pull request is about:
 
-When you're ready to merge into master; make a new tag for the current state of master. Put the date (or something very descriptive) as the tag name. This way if things go wrong - we still have access to the last known working state of the addon.
+* MAJOR_CHANGE - for any substantial changes ie 
+  * Any changes that span multiple files involving large chunks of changes
+  * Any new features you'd like to add 
+  * Deleting a file 
 
-A changelog ought to be written as well with the date of the merge. It ought to contain notes of everything that was merged into `master` from `develop` on that day. 
+* FIX - for anything simple such as  
+  * Adding a single function 
+  * Updating documentation 
+  * spelling mistakes 
 
-It's up to you how to write the changelog but I tend to just use `git log` which can provide a nice detailed log output of past commits.  
+Please also be very descriptive in your title. If it's too ambiguous I might refuse your pull request and ask you to re-submit. 
 
-`git log <tag or sha>..HEAD`
+When Mergin a pull request
+===
+Make a new tag for the current state of master. Put the date (or something very descriptive) as the tag name. This way if things go wrong - we still have access to the last known working state of the addon.
 
-This will return all the commits from the specified tag or sha to the current state of `master` which should at this point contain changed merged in from `develop`
+After you merge the pull request, update the Changelog page with the date as well as the pull request number. This should be done for all merged pull requests. 
 
-Add a new wiki page for the new changelog. 
+
