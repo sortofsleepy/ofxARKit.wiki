@@ -18,10 +18,9 @@ If you'd like to submit a Pull Request - please make sure to make it against the
 
 Please also be very descriptive in your title. If it's too ambiguous I might refuse your pull request and ask you to re-submit. 
 
-When Mergin a pull request
-===
-Make a new tag for the current state of master. Put the date (or something very descriptive) as the tag name. This way if things go wrong - we still have access to the last known working state of the addon.
+Mergin into `master`
+===========
+You should never ever directly push into master. It is intended for code that is known to be in a mostly bug-free state. Instead, file a pull request from `develop` against `master` and then merge. This way the change log almost writes itself within the pull request. 
 
-After you merge the pull request, update the Changelog page with the date as well as the pull request number. This should be done for all merged pull requests. 
-
-
+When you're done, add a new entry to the wiki with a link to the pull request. 
+ 
