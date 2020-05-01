@@ -8,3 +8,12 @@ Add a new item in the following format
 * 6/24/2019 - PR #68
  
 ```
+
+
+
+***
+4/30/2020
+
+Fix an issue where person segmentation was being rendered by the camera class when a body tracking related configuration was in use. 
+
+[PR 76](https://github.com/sortofsleepy/ofxARKit/pull/76)
