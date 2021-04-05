@@ -10,6 +10,8 @@ Add a new item in the following format
  
 ```
 
+Newest PR should be first. 
+
 [old changelogs](old-logs.zip)
 
 ***
