@@ -12,6 +12,12 @@ Add a new item in the following format
 
 [old changelogs](old-logs.zip)
 
+***
+4/5/2021
+
+Merge in work of Pierre Tardif in relation to Airpods + minor updates readme.
+
+[PR 79](https://github.com/sortofsleepy/ofxARKit/pull/79/)
 
 ***
 4/30/2020
