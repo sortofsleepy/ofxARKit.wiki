@@ -15,6 +15,13 @@ Newest PR should be first.
 [old changelogs](old-logs.zip)
 
 ***
+8/15/2021
+
+Merge in fixes for issues caused by Airpods code and minor improvements 
+
+[PR 82](https://github.com/sortofsleepy/ofxARKit/pull/82)
+
+***
 4/5/2021
 
 Merge in work of Pierre Tardif in relation to Airpods + minor updates readme.
