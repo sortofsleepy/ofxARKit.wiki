@@ -4,7 +4,7 @@ The class `ARProcessor` deals with joining all of these different bits of functi
 
 There are the following classes/files that are part of the addon
 * `ARAnchorManager` : a helper class to help deal with managing `ARAnchor` objects as well as `ARPlaneAnchor` objects.
-* `ARCam` : deals with managing the camera data found by ARKit and generating something that can be displayed.
+* `Camera` : deals with managing the camera data found by ARKit and generating something that can be displayed.
 * `ARDebugUtils` : as the name suggests - this deals with debugging helpers. At the moment, it's able to handle feature detection and drawing a point cloud. It can also show some general debugging information.
 * `ARObject` : this is a header file that declares `PlaneAnchorObject` and `ARObject`. These structs are used to store converted ARKit data into something more oF friendly.
 * `ARShaders` : this stores the core shaders needed by the addon.
